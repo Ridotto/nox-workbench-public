@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+.claude/hooks/.logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (database and uploaded files)
+data/drama_generator.db
+data/drama_generator.db-wal
+data/drama_generator.db-shm
+data/huobao_drama.db
+data/huobao_drama.db-wal
+data/huobao_drama.db-shm
+data/.app-key
+data/public.sql
+data/*.bak*
+data/verification-*/
+data/static/
+data/storage/
+backend/eval/video-prompt/results/
+
+# Config
+configs/config.yaml
+
+# Misc
+tmp/
+temp/
+.worktrees/
+.superpowers/
+/CLAUDE.md
+/AGENTS.md
+.omx/
+.playwright-cli/
+output/playwright/
+.gstack/

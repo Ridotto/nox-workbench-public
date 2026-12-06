@@ -1,0 +1,72 @@
+[
+  {
+    "id": "storyboard-01",
+    "target_type": "storyboard",
+    "description": "角色在昏暗走廊里回头，听见门后脚步声",
+    "duration": 5,
+    "expected_tags": ["@林雨", "@旧走廊"]
+  },
+  {
+    "id": "storyboard-02",
+    "target_type": "storyboard",
+    "description": "女主隔着雨夜车窗看见男主站在便利店灯下",
+    "duration": 6,
+    "expected_tags": ["@林雨", "@便利店雨夜"]
+  },
+  {
+    "id": "storyboard-03",
+    "target_type": "storyboard",
+    "description": "反派把旧钥匙推到桌面边缘，镜头贴近钥匙划痕",
+    "duration": 4,
+    "expected_tags": ["@顾沉", "@旧钥匙"]
+  },
+  {
+    "id": "storyboard-04",
+    "target_type": "storyboard",
+    "description": "女主抱着相框坐在空荡客厅，窗外闪电照亮泪痕",
+    "duration": 7,
+    "expected_tags": ["@林雨", "@空客厅", "@旧相框"]
+  },
+  {
+    "id": "segment-01",
+    "target_type": "segment",
+    "description": "走廊停步、听见脚步、慢慢握紧旧钥匙的连续压迫感",
+    "duration": 10,
+    "expected_tags": ["@林雨", "@旧走廊", "@旧钥匙"]
+  },
+  {
+    "id": "segment-02",
+    "target_type": "segment",
+    "description": "便利店外雨声、男主回头、女主迟疑下车的三段情绪推进",
+    "duration": 12,
+    "expected_tags": ["@林雨", "@顾沉", "@便利店雨夜"]
+  },
+  {
+    "id": "segment-03",
+    "target_type": "segment",
+    "description": "客厅争执从压低声音到相框摔落，最终两人沉默对视",
+    "duration": 14,
+    "expected_tags": ["@林雨", "@顾沉", "@空客厅", "@旧相框"]
+  },
+  {
+    "id": "custom-repair-01",
+    "target_type": "custom_shot_repair",
+    "description": "补一条手指按下门把手的特写，前后帧都要保持走廊冷光",
+    "duration": 5,
+    "expected_tags": ["@旧走廊"]
+  },
+  {
+    "id": "custom-repair-02",
+    "target_type": "custom_shot_repair",
+    "description": "补一条旧钥匙从掌心滑落的慢动作，用首尾帧衔接桌面位置",
+    "duration": 4,
+    "expected_tags": ["@旧钥匙"]
+  },
+  {
+    "id": "custom-repair-03",
+    "target_type": "custom_shot_repair",
+    "description": "补一条相框裂纹被闪电照亮的瞬间，首尾帧保持客厅构图",
+    "duration": 6,
+    "expected_tags": ["@旧相框", "@空客厅"]
+  }
+]
